@@ -1,5 +1,7 @@
 # TRPatchTools — TalesRunner FileList Maker
 
+<img width="620" height="252" alt="Screenshot 2026-08-29 040213" src="https://github.com/user-attachments/assets/3b2c622f-83f0-4297-9902-b4f1e2d8f46c" />
+
 **TalesRunner FileList Maker** is a patch tool for the Rhaon client (`talesrunner.exe`). It scans your game client folder and writes `filelist.txt` — the manifest the launcher downloads from your web server to see what to patch and how to update client data.
 
 After you publish `filelist.txt`, the patch files, and `patch.xml`, players can start **talesrunner.exe** and enter the game through the Rhaon client as usual.
